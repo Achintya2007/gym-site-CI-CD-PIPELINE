@@ -1,0 +1,6 @@
+{
+  "name": "Bramwell",
+  "description": "Pacific Northwest architecture and mass timber fabrication studio specializing in civic libraries, coastal residences, and adaptive reuse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
