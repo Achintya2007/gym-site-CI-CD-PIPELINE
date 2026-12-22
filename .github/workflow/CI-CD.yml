@@ -20,9 +20,9 @@ jobs:
 
       - name: install dependancies
         run:  install i --legacy-peer-deps
-
+x
       - name: run lint
         run: npm run lint
 
 
-        
+
